@@ -1,0 +1,6 @@
+Work Email,Full Name,Job Title,Company,Industry,Company Size,Employees,Country,Website
+clara.hoffmann@finbridge.example,Clara Hoffmann,VP of Risk & Compliance,FinBridge Europe,FinTech,51-200,130,Germany,https://finbridge.example
+CLARA.HOFFMANN@FINBRIDGE.EXAMPLE,Clara Hoffmann Duplicate,VP of Risk,FinBridge Europe,FinTech,51-200,130,Germany,https://finbridge.example
+not-an-email,Bad Email Row,CTO,Broken Co,B2B SaaS,11-50,20,Germany,https://broken.example
+missing.name@noname.example,,Head of Security,NoName Corp,Cybersecurity,51-200,75,France,https://noname.example
+bad.count@countco.example,Alex Count,CISO,CountCo,FinTech,51-200,abc,Spain,https://countco.example

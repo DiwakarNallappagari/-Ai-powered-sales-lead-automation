@@ -1,0 +1,6 @@
+email,first_name,last_name,job_title,company_name,company_industry,company_employee_range,company_employee_count,company_country,company_website,source
+clara.hoffmann@finbridge.example,Clara,Hoffmann,VP of Risk & Compliance,FinBridge Europe,FinTech,51-200,130,Germany,https://finbridge.example,csv_import
+marcus.lind@finbridge.example,Marcus,Lind,CTO,FinBridge Europe,FinTech,51-200,130,Germany,https://finbridge.example,csv_import
+priya.nair@healthgrid.example,Priya,Nair,Head of Information Security,HealthGrid Cloud,HealthTech,201-500,320,United Kingdom,https://healthgrid.example,csv_import
+oliver.grant@metricpulse.example,Oliver,Grant,Founder & CEO,MetricPulse,B2B SaaS,11-50,42,Netherlands,https://metricpulse.example,csv_import
+sofia.rossi@veritasai.example,Sofia,Rossi,Security Engineering Lead,Veritas AI,AI / Data,51-200,88,Italy,https://veritasai.example,csv_import
